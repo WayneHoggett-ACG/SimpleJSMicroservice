@@ -27,16 +27,7 @@ npm ci --prefix services/cart-service
 npm run lint --prefix frontend
 npm run build --prefix frontend
 
-# Sanity-check the container builds
-docker build -t product-service:local services/product-service
-docker build -t cart-service:local services/cart-service
-docker build -t frontend:local frontend
 
-# Render the Helm charts locally
-helm template charts/simple-grocery-store
-
-# Prune stray build artifacts
-git clean -ndx
 ```
 
 > Most day-to-day work only needs the two or three commands relevant to the
